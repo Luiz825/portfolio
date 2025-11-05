@@ -25,12 +25,6 @@ return(
     <MenubarTrigger>About</MenubarTrigger>
     </Link>
   </MenubarMenu>
-      <MenubarMenu>
-    <Link href="/projects">
-    <MenubarTrigger>Projects</MenubarTrigger>
-    </Link>
-
-    </MenubarMenu>
     <MenubarMenu>
     <Link href="/contact">
     <MenubarTrigger>Contact</MenubarTrigger>

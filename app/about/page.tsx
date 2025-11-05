@@ -1,10 +1,12 @@
+import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 
 export default function AboutPage() {
   return (
     <div className="flex items-start justify-center gap-25 py-18">
-      <div>
+      <div className="flex flex-col">
+      <div className="flex">
             <Image
                 src="/Luiz_Grad_photo.jpeg"
                 alt="Luiz Gonzalez"
@@ -13,11 +15,15 @@ export default function AboutPage() {
                 className="rounded-full shadow-lg object-cover"
               />
         </div>
+      <div className="flex justify-center py-10">
+      <Button className="">Download Resume</Button>
+        </div>
+        </div>
 
         <div className="flex flex-col max-w-md">
-        <h1 className="text-6xl font-bold">Luiz Gonzalez</h1>
+        <h1 className="text-6xl font-bold">Hi</h1>
         <p className="mt-4 text-lg text-gray-600 dark:text-gray-300">
-        My name is Luiz and I am currently a Solutions Architect at AWS in Austin. I have a bachelors 
+        My name is Luiz Gonzalez and I am currently a Solutions Architect at AWS in Austin. I have a bachelors 
         degree in Computer Engineering and have a strong background with cloud computing in particular with AWS. I love to learn new things and always give 110%.  
         </p>
 
@@ -74,7 +80,7 @@ export default function AboutPage() {
         <div>
         <div className="flex justify-between items-center">
         <h3 className="text-2xl font-bold mt-4">SDSU SMILE Laboratory</h3>
-        <span className="text-gray-500 dark:text-gray-400 italic mt-6">Summer 2023</span>
+        <span className="text-gray-500 dark:text-gray-400 italic mt-6">June 2022 - June 2023</span>
         </div>        
         <p className=" text-lg text-gray-600 font-bold">
         Undergraduate Robotics Research Assitant 
