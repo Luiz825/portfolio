@@ -15,9 +15,7 @@ export default function AboutPage() {
                 className="rounded-full shadow-lg object-cover"
               />
         </div>
-      <div className="flex justify-center py-10">
-      <Button className="">Download Resume</Button>
-        </div>
+
         </div>
 
         <div className="flex flex-col max-w-md">
